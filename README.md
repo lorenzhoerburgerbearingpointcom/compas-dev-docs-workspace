@@ -51,31 +51,15 @@ We will add it later, so the structure should leave room for it.
 1. ⬜ **Collect existing docs.** List which documentation exists and where it lives. See [Existing Docs](existing-docs.md).
 1. ⬜ **Choose a publishing approach.** Options are Confluence (as Seapath does) or Markdown in a dedicated repository.
 1. ⬜ **Decide how people find the docs.** One option is a central CoMPAS website. See [Option: CoMPAS Website](#option-compas-website).
-1. ⬜ **Write the documentation outline.** Add a short description for each section.
+1. 🟡 **Write the documentation outline.** Add a short description for each section. See [Documentation Outline](docs-outline.md).
 1. ⬜ **Write the tutorial outline.**
 1. ⬜ **Assign writers** to each section.
 1. ⬜ **Present and review** with the community.
 1. ⬜ **Publish** the documentation.
 
-## Example Documentation Outline
+## Documentation Outline
 
-### Introduction
-
-* What is CoMPAS?
-* Architecture. CoMPAS OpenSCD is plugin based.
-
-### Plugin API Reference
-
-A complete reference of the plugin API.
-
-### Tutorial: Build Your First Plugin
-
-1. Learn the plugin API
-1. Style your plugin
-1. Integrate your plugin into CoMPAS OpenSCD
-1. Examples and libraries for Svelte, JavaScript, TypeScript and LitElement
-
-**Idea:** Provide an `npx` generator that creates a new plugin project.
+See [Documentation Outline](docs-outline.md).
 
 ## Publication Options
 
